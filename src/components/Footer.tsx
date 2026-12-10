@@ -38,7 +38,8 @@ const Footer = () => (
           </h4>
           <p className="text-sm text-background/70 mb-1">eddiestravel@outlook.com</p>
           <p className="text-sm text-background/70 mb-1">07412 598775</p>
-          <p className="text-sm text-background/70 mb-4">63 Elm Park, Hill of Beath, Cowdenbeath, Fife, KY4 8BF</p>
+          <p className="text-sm text-background/70 mb-1">Registered Office: 197 King Street, Aberdeen, Scotland, AB24 5AH</p>
+          <p className="text-sm text-background/70 mb-4">Tours operate from Edinburgh</p>
           <div className="flex gap-4">
             <a href="https://www.facebook.com/p/Eddies-travel-Edin-limited-61553006424412/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-background/60 hover:text-primary transition-colors">
               <Facebook size={20} />
