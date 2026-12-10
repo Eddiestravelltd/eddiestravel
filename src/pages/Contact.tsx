@@ -83,7 +83,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm font-medium mb-1">Address</p>
-                    <p className="text-sm text-muted-foreground">197 King Street, Aberdeen, Scotland, AB24 5AH</p>
+                    <p className="text-sm text-muted-foreground">63 Elm Park, Hill of Beath, Cowdenbeath, Fife, KY4 8BF</p>
                   </div>
                 </div>
               </div>
