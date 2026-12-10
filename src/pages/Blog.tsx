@@ -42,7 +42,7 @@ const Blog = () => {
       <SEO
         title="Scottish Travel Blog | Tips, Stories & Hidden Gems | Eddie's Travel"
         description="Read our latest Scottish travel articles — insider tips, hidden gems, local events and destination guides to help you plan the perfect Scotland trip."
-        canonical="https://eddiestravel.lovable.app/blog"
+        canonical="https://eddiestravel.co.uk/blog"
       />
 
       {/* Hero */}

@@ -67,7 +67,7 @@ const BespokeTours = () => {
       <SEO
         title="Bespoke Scotland Tours | Custom Private Scottish Itineraries"
         description="Design your own private Scotland tour with Eddie's Travel. Personalised itineraries covering the Highlands, islands, castles, whisky distilleries and more. Luxury Mercedes transport, expert local guide."
-        canonical="https://eddiestravel.lovable.app/bespoke-tours"
+        canonical="https://eddiestravel.co.uk/bespoke-tours"
       />
       {/* Hero */}
       <section className="relative py-20 sm:py-28 min-h-[280px] sm:min-h-[340px] flex items-center">

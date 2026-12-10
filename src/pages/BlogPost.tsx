@@ -86,7 +86,7 @@ const BlogPost = () => {
       <SEO
         title={`${post.title} | Eddie's Travel Scotland Blog`}
         description={post.excerpt || post.content.substring(0, 155)}
-        canonical={`https://eddiestravel.lovable.app/blog/${post.slug}`}
+        canonical={`https://eddiestravel.co.uk/blog/${post.slug}`}
         ogType="article"
       />
 

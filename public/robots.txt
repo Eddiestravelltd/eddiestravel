@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://eddiestravel.lovable.app/sitemap.xml
+Sitemap: https://eddiestravel.co.uk/sitemap.xml

@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 
-const SITE_URL = "https://eddiestravel.lovable.app";
+const SITE_URL = "https://eddiestravel.co.uk";
 const SITE_NAME = "Eddie's Travel Scotland";
-const DEFAULT_OG_IMAGE = "https://eddiestravel.lovable.app/og-image.png";
+const DEFAULT_OG_IMAGE = "https://eddiestravel.co.uk/og-image.png";
 
 interface SEOProps {
   title: string;

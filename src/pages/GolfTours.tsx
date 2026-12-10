@@ -12,7 +12,7 @@ const GolfTours = () => {
       <SEO
         title="Scotland Golf Tours | St Andrews, Championship Links & Luxury Transfers"
         description="Private golf tours of Scotland — St Andrews pilgrimages, multi-day championship links experiences, whisky & golf packages, and VIP airport-to-course transfers in luxury Mercedes vehicles."
-        canonical="https://eddiestravel.lovable.app/golf-tours"
+        canonical="https://eddiestravel.co.uk/golf-tours"
       />
 
       {/* Hero */}

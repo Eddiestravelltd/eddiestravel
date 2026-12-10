@@ -45,7 +45,7 @@ const ShoreExcursions = () => {
       <SEO
         title="Shore Excursions Scotland | Cruise Port Tours from Edinburgh, Glasgow & Dundee"
         description="Shore excursions from Edinburgh, Glasgow and Dundee cruise ports. Private small-group tours with professional driver-guide and luxury Mercedes transport. Contact us for pricing."
-        canonical="https://eddiestravel.lovable.app/shore-excursions"
+        canonical="https://eddiestravel.co.uk/shore-excursions"
       />
 
       {/* Hero */}
