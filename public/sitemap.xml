@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://eddiestravel.co.uk/</loc>
+    <loc>https://www.eddiestravel.co.uk/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/curated-tours</loc>
+    <loc>https://www.eddiestravel.co.uk/curated-tours</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/bespoke-tours</loc>
+    <loc>https://www.eddiestravel.co.uk/bespoke-tours</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/golf-tours</loc>
+    <loc>https://www.eddiestravel.co.uk/golf-tours</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/shore-excursions</loc>
+    <loc>https://www.eddiestravel.co.uk/shore-excursions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/about</loc>
+    <loc>https://www.eddiestravel.co.uk/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/faq</loc>
+    <loc>https://www.eddiestravel.co.uk/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/contact</loc>
+    <loc>https://www.eddiestravel.co.uk/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://eddiestravel.co.uk/blog</loc>
+    <loc>https://www.eddiestravel.co.uk/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
