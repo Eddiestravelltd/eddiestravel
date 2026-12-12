@@ -87,7 +87,7 @@ const Index = () => {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { icon: MapPin, title: "Local Expertise", desc: "Born and raised in Scotland, we share stories and secrets you won't find in any guidebook." },
+              { icon: MapPin, title: "Local Expertise", desc: "Living in Scotland since 2000, we share stories and secrets you won't find in any guidebook." },
               { icon: Shield, title: "Small Groups", desc: "Maximum 6 guests per tour means personal attention, flexible stops and a relaxed pace." },
               { icon: Heart, title: "Bespoke Itineraries", desc: "From a single day to a fortnight, every itinerary is crafted around your interests and pace.", link: "/bespoke-tours" },
               { icon: Star, title: "Premium Comfort", desc: "Travel in a luxury Mercedes minivan with complimentary water and door-to-door pick-up." },
