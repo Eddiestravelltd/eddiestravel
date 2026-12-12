@@ -11,6 +11,8 @@ export interface Tour {
   title: string;
   duration: string;
   price: string;
+  // Approximate USD equivalent at GBP 1 = USD 1.30 (Dec 2026). Tours are charged in GBP.
+  usdApprox: string;
   vehicle: string;
   image: string;
   shortDescription: string;
@@ -26,6 +28,7 @@ export const tours: Tour[] = [
     title: "Dunfermline Abbey, Stirling Castle & Rosslyn Chapel",
     duration: "1 Day (10 hours)",
     price: "£695",
+    usdApprox: "904",
     vehicle: "6-seater Mercedes V-Class",
     image: tourStirling,
     shortDescription:
@@ -44,6 +47,7 @@ export const tours: Tour[] = [
     title: "Private Loch Ness & Highlands",
     duration: "1 Day (12 hours 15 min)",
     price: "£890",
+    usdApprox: "1,157",
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlencoe,
     shortDescription:
@@ -62,6 +66,7 @@ export const tours: Tour[] = [
     title: "Loch Lomond, Stirling Castle & The Kelpies",
     duration: "1 Day (10 hours)",
     price: "£695",
+    usdApprox: "904",
     vehicle: "6-seater Mercedes V-Class",
     image: tourLochness,
     shortDescription:
@@ -79,6 +84,7 @@ export const tours: Tour[] = [
     title: "Isle of Skye",
     duration: "3 Days / 2 Nights",
     price: "£2,385",
+    usdApprox: "3,101",
     vehicle: "6-seater Mercedes V-Class",
     nights: 2,
     image: tourSkye,
@@ -99,6 +105,7 @@ export const tours: Tour[] = [
     title: "Islay Whisky & Landscapes",
     duration: "4 Days / 3 Nights",
     price: "£3,230",
+    usdApprox: "4,199",
     vehicle: "6-seater Mercedes V-Class",
     nights: 3,
     requiresFerry: true,
@@ -120,6 +127,7 @@ export const tours: Tour[] = [
     title: "Orkney Exquisite",
     duration: "5 Days / 4 Nights",
     price: "£4,075",
+    usdApprox: "5,298",
     vehicle: "6-seater Mercedes V-Class",
     nights: 4,
     requiresFerry: true,
@@ -141,6 +149,7 @@ export const tours: Tour[] = [
     title: "Lewis & Harris",
     duration: "5 Days / 4 Nights",
     price: "£4,075",
+    usdApprox: "5,298",
     vehicle: "6-seater Mercedes V-Class",
     nights: 4,
     requiresFerry: true,

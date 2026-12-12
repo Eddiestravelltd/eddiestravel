@@ -58,7 +58,7 @@ const CuratedTours = () => {
                   <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-4">
                     <span className="flex items-center gap-1"><Clock size={15} /> {tour.duration}</span>
                     <span className="flex items-center gap-1"><Users size={15} /> {tour.vehicle}</span>
-                    <span className="font-heading text-lg font-bold text-primary">{tour.price}</span>
+                    <span className="font-heading text-lg font-bold text-primary">{tour.price} <span className="text-sm font-normal text-muted-foreground">per group · approx. US${tour.usdApprox}</span></span>
                   </div>
                   <p className="text-xs text-muted-foreground mb-4">Guests' accommodation is not included in the tour price.</p>
                   <p className="text-muted-foreground mb-5 leading-relaxed">{tour.shortDescription}</p>
@@ -124,7 +124,7 @@ const CuratedTours = () => {
                   <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-4">
                     <span className="flex items-center gap-1"><Clock size={15} /> {tour.duration}</span>
                     <span className="flex items-center gap-1"><Users size={15} /> {tour.vehicle}</span>
-                    <span className="font-heading text-lg font-bold text-primary">{tour.price}</span>
+                    <span className="font-heading text-lg font-bold text-primary">{tour.price} <span className="text-sm font-normal text-muted-foreground">per group · approx. US${tour.usdApprox}</span></span>
                   </div>
                   <p className="text-xs text-muted-foreground mb-2">Guests' accommodation is not included in the tour price.</p>
                   {tour.requiresFerry && (
@@ -227,7 +227,7 @@ const CuratedTours = () => {
             </div>
           </div>
           <p className="text-xs text-muted-foreground text-center mt-6">
-            Accommodation, entrance fees, ferries, trains, flights and meals are not included unless otherwise stated.
+            Prices are per group, not per person. US dollar figures are approximate, based on £1 = US$1.30, and tours are charged in GBP. Accommodation, entrance fees, ferries, trains, flights and meals are not included unless otherwise stated.
           </p>
         </div>
       </section>

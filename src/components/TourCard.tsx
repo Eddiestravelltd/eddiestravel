@@ -33,7 +33,7 @@ const TourCard = ({ tour }: { tour: Tour }) => (
         </span>
       </div>
       <div className="flex items-center justify-between">
-        <span className="font-heading text-lg font-bold text-primary">{tour.price}</span>
+        <span className="font-heading text-lg font-bold text-primary">{tour.price} <span className="text-xs font-normal text-muted-foreground">per group · approx. US${tour.usdApprox}</span></span>
         <Link
           to={`/curated-tours#${tour.slug}`}
           className="text-sm font-medium text-accent hover:text-gold-hover transition-colors"
