@@ -25,7 +25,7 @@ export interface Tour {
 export const tours: Tour[] = [
   {
     slug: "dunfermline-stirling-rosslyn",
-    title: "Dunfermline Abbey, Stirling Castle & Rosslyn Chapel",
+    title: "Rosslyn Chapel, Stirling Castle & Dunfermline Abbey",
     duration: "1 Day (10 hours)",
     price: "£695",
     usdApprox: "904",
