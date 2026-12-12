@@ -74,6 +74,13 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Book Direct Banner */}
+      <div className="bg-primary text-primary-foreground text-center px-4 py-3">
+        <p className="text-sm sm:text-base font-medium">
+          Book Direct &amp; Save — no booking platform fees. Best price guaranteed when you book on this website.
+        </p>
+      </div>
+
       {/* Why Choose Eddie's */}
       <section className="section-padding bg-section-alt">
         <div className="container-narrow mx-auto">
@@ -222,6 +229,24 @@ const Index = () => {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Why Book Direct */}
+      <section className="section-padding bg-section-alt">
+        <div className="container-narrow mx-auto">
+          <div className="text-center mb-10">
+            <h2 className="font-heading text-3xl sm:text-4xl font-bold mb-4">
+              Why Book <span className="text-primary">Direct</span> with Eddie?
+            </h2>
+          </div>
+          <ul className="max-w-3xl mx-auto space-y-4 text-muted-foreground leading-relaxed">
+            <li><strong className="text-foreground">Best price guaranteed</strong> — booking platforms add up to 27% commission. Book here and that money stays in your pocket.</li>
+            <li><strong className="text-foreground">Free cancellation</strong> up to 7 days before your tour.</li>
+            <li><strong className="text-foreground">Talk to your driver-guide directly</strong> — message Eddie on WhatsApp, no call centres, no middlemen.</li>
+            <li><strong className="text-foreground">Your tour, your pace</strong> — the route can be tailored to you. Want a shorter day, more photo stops, or to skip the long drive to Loch Ness? Just ask Eddie. Door-to-door pickup from your Edinburgh hotel included.</li>
+            <li><strong className="text-foreground">Small groups only</strong> — maximum 6 guests in our Mercedes V-Class.</li>
+          </ul>
         </div>
       </section>
 

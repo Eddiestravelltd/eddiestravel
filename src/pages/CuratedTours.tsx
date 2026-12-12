@@ -60,6 +60,7 @@ const CuratedTours = () => {
                     <span className="flex items-center gap-1"><Users size={15} /> {tour.vehicle}</span>
                     <span className="font-heading text-lg font-bold text-primary">{tour.price} <span className="text-sm font-normal text-muted-foreground">per group · approx. US${tour.usdApprox}</span></span>
                   </div>
+                  <p className="text-sm font-medium text-primary mb-2">{tour.directSaving}</p>
                   <p className="text-xs text-muted-foreground mb-4">Guests' accommodation is not included in the tour price.</p>
                   <p className="text-muted-foreground mb-5 leading-relaxed">{tour.shortDescription}</p>
                   <h4 className="font-heading text-sm font-semibold uppercase tracking-wider mb-3">Highlights</h4>
@@ -126,6 +127,7 @@ const CuratedTours = () => {
                     <span className="flex items-center gap-1"><Users size={15} /> {tour.vehicle}</span>
                     <span className="font-heading text-lg font-bold text-primary">{tour.price} <span className="text-sm font-normal text-muted-foreground">per group · approx. US${tour.usdApprox}</span></span>
                   </div>
+                  <p className="text-sm font-medium text-primary mb-2">{tour.directSaving}</p>
                   <p className="text-xs text-muted-foreground mb-2">Guests' accommodation is not included in the tour price.</p>
                   {tour.requiresFerry && (
                     <div className="flex items-start gap-2 bg-accent/10 border border-accent/30 rounded-md p-3 mb-4">

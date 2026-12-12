@@ -13,6 +13,7 @@ export interface Tour {
   price: string;
   // Approximate USD equivalent at GBP 1 = USD 1.30 (Dec 2026). Tours are charged in GBP.
   usdApprox: string;
+  directSaving: string;
   vehicle: string;
   image: string;
   shortDescription: string;
@@ -29,6 +30,7 @@ export const tours: Tour[] = [
     duration: "1 Day (10 hours)",
     price: "£695",
     usdApprox: "904",
+    directSaving: "Book direct and save £255 — booking platforms charge £950 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourStirling,
     shortDescription:
@@ -48,6 +50,7 @@ export const tours: Tour[] = [
     duration: "1 Day (12 hours 15 min)",
     price: "£890",
     usdApprox: "1,157",
+    directSaving: "Book direct and save £330 — booking platforms charge £1,220 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlencoe,
     shortDescription:
@@ -67,6 +70,7 @@ export const tours: Tour[] = [
     duration: "1 Day (10 hours)",
     price: "£695",
     usdApprox: "904",
+    directSaving: "Book direct for our best price — no platform fees, ever.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourLochness,
     shortDescription:
@@ -85,6 +89,7 @@ export const tours: Tour[] = [
     duration: "3 Days / 2 Nights",
     price: "£2,385",
     usdApprox: "3,101",
+    directSaving: "Book direct for our best price — no platform fees, ever.",
     vehicle: "6-seater Mercedes V-Class",
     nights: 2,
     image: tourSkye,
@@ -106,6 +111,7 @@ export const tours: Tour[] = [
     duration: "4 Days / 3 Nights",
     price: "£3,230",
     usdApprox: "4,199",
+    directSaving: "Book direct for our best price — no platform fees, ever.",
     vehicle: "6-seater Mercedes V-Class",
     nights: 3,
     requiresFerry: true,
@@ -128,6 +134,7 @@ export const tours: Tour[] = [
     duration: "5 Days / 4 Nights",
     price: "£4,075",
     usdApprox: "5,298",
+    directSaving: "Book direct for our best price — no platform fees, ever.",
     vehicle: "6-seater Mercedes V-Class",
     nights: 4,
     requiresFerry: true,
@@ -150,6 +157,7 @@ export const tours: Tour[] = [
     duration: "5 Days / 4 Nights",
     price: "£4,075",
     usdApprox: "5,298",
+    directSaving: "Book direct for our best price — no platform fees, ever.",
     vehicle: "6-seater Mercedes V-Class",
     nights: 4,
     requiresFerry: true,
