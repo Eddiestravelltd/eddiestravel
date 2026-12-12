@@ -7,6 +7,41 @@ import curatedHero from "@/assets/curated-tours-hero.jpg";
 import eddieWithCar from "@/assets/eddie-with-car.webp";
 import vclassVehicle from "@/assets/vclass-vehicle.webp";
 
+
+const BOKUN_CHANNEL = "8b956080-fe7f-4205-be74-066b84ab2ed2";
+const BOKUN_EXPERIENCE: Record<string, number> = {
+  "dunfermline-stirling-rosslyn": 825987,
+  "private-loch-ness-highlands": 752742,
+  "isle-of-skye": 1383719,
+  "islay-tour": 1383721,
+  "orkney-exquisite": 1383722,
+  "lewis-harris": 1383723,
+};
+
+const BookButton = ({ slug, title }: { slug: string; title: string }) => {
+  const experienceId = BOKUN_EXPERIENCE[slug];
+  if (experienceId) {
+    return (
+      <button
+        className="bokunButton inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors border-none cursor-pointer"
+        id={`bokun_${slug.replace(/-/g, "_")}`}
+        data-src={`https://widgets.bokun.io/online-sales/${BOKUN_CHANNEL}/experience/${experienceId}?partialView=1`}
+        data-testid="widget-book-button"
+      >
+        Book This Tour
+      </button>
+    );
+  }
+  return (
+    <Link
+      to={`/contact?tour=${encodeURIComponent(title)}`}
+      className="inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors"
+    >
+      Book This Tour
+    </Link>
+  );
+};
+
 const CuratedTours = () => {
   const dayTours = tours.filter((t) => t.type === "day");
   const multiTours = tours.filter((t) => t.type === "multi");
@@ -72,32 +107,7 @@ const CuratedTours = () => {
                       </li>
                   )}
                   </ul>
-                  {tour.slug === "loch-lomond-stirling-kelpies" ? (
-                    <button
-                      className="bokunButton inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors border-none cursor-pointer"
-                      id="bokun_b7f4e164_9c5b_4fc5_9a42_4112edd5a48b"
-                      data-src="https://widgets.bokun.io/online-sales/8b956080-fe7f-4205-be74-066b84ab2ed2/experience/825987?partialView=1"
-                      data-testid="widget-book-button"
-                    >
-                      Book This Tour
-                    </button>
-                  ) : tour.slug === "private-loch-ness-highlands" ? (
-                    <button
-                      className="bokunButton inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors border-none cursor-pointer"
-                      id="bokun_b46417ef_f7bf_4c06_b270_cccb5912e6bf"
-                      data-src="https://widgets.bokun.io/online-sales/8b956080-fe7f-4205-be74-066b84ab2ed2/experience/752742?partialView=1"
-                      data-testid="widget-book-button"
-                    >
-                      Book This Tour
-                    </button>
-                  ) : (
-                    <Link
-                      to={`/contact?tour=${encodeURIComponent(tour.title)}`}
-                      className="inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors"
-                    >
-                      Book This Tour
-                    </Link>
-                  )}
+                  <BookButton slug={tour.slug} title={tour.title} />
                 </div>
               </article>
             )}
@@ -155,12 +165,7 @@ const CuratedTours = () => {
                       </li>
                   )}
                   </ul>
-                  <Link
-                  to={`/contact?tour=${encodeURIComponent(tour.title)}`}
-                  className="inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors">
-
-                    Book This Tour
-                  </Link>
+                  <BookButton slug={tour.slug} title={tour.title} />
                 </div>
               </article>
             )}
