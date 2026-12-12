@@ -29,7 +29,7 @@ const faqsByCategory: Record<string, { q: string; a: React.ReactNode }[]> = {
   "tour-details": [
     {
       q: "How many people are in each tour group?",
-      a: "Our tours are genuinely small-group: a maximum of 6 guests on day tours (Mercedes V-Class) and 8 guests on multi-day tours (Mercedes Vito Tourer). This means personal attention, flexible stops and a relaxed pace.",
+      a: "Our tours are genuinely small-group: a maximum of 6 guests (Mercedes V-Class). For larger groups of 7–16 guests we can arrange a 16-seat minibus on a separate quote. This means personal attention, flexible stops and a relaxed pace.",
     },
     {
       q: "Do you provide pick-up and drop-off?",
@@ -69,11 +69,11 @@ const faqsByCategory: Record<string, { q: string; a: React.ReactNode }[]> = {
     },
     {
       q: "How far in advance should I book?",
-      a: "For day tours, at least 24 hours in advance is recommended. Multi-day tours should be booked 7–14 days ahead. During peak season (June–August), early booking is strongly recommended to secure your preferred dates.",
+      a: "Day tours can be booked up to 7 days before departure. Multi-day tours must be booked at least 2 months ahead, as accommodation in the Highlands and islands sells out well in advance. During peak season (June–August), early booking is strongly recommended to secure your preferred dates.",
     },
     {
       q: "What is the cancellation policy?",
-      a: <>Day tours are fully refundable if cancelled more than 24 hours before departure. Multi-day tours require 7 days' notice (for 3-day tours) or 14 days' notice (for 4–5 day tours) for a full refund. <Link to="/contact" className="text-primary hover:underline font-medium">Contact us</Link> directly for special circumstances.</>,
+      a: <>All tours are fully refundable if cancelled at least 7 days before departure. Cancellations within 7 days of departure are non-refundable. <Link to="/contact" className="text-primary hover:underline font-medium">Contact us</Link> directly for special circumstances.</>,
     },
     {
       q: "Can I create a custom itinerary?",
