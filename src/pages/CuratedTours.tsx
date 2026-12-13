@@ -17,6 +17,8 @@ const BOKUN_EXPERIENCE: Record<string, number> = {
   "islay-tour": 1383721,
   "orkney-exquisite": 1383722,
   "lewis-harris": 1383723,
+  "private-glencoe-day-tour": 1384178,
+  "glenfinnan-viaduct-highland-cows": 1384177,
 };
 
 const BookButton = ({ slug, title }: { slug: string; title: string }) => {
