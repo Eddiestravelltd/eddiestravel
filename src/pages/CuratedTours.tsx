@@ -20,6 +20,7 @@ const BOKUN_EXPERIENCE: Record<string, number> = {
   "lewis-harris": 1383723,
   "private-glencoe-day-tour": 1384178,
   "glenfinnan-viaduct-highland-cows": 1384177,
+  "edinburgh-cruise-shore-excursion": 1384186,
 };
 
 const BookButton = ({ slug, title }: { slug: string; title: string }) => {
