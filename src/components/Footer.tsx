@@ -28,6 +28,8 @@ const Footer = () => (
             <li><Link to="/about" className="hover:text-primary transition-colors">About Us</Link></li>
             <li><Link to="/faq" className="hover:text-primary transition-colors">FAQs</Link></li>
             <li><Link to="/contact" className="hover:text-primary transition-colors">Contact</Link></li>
+            <li><Link to="/terms" className="hover:text-primary transition-colors">Terms &amp; Conditions</Link></li>
+            <li><Link to="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link></li>
           </ul>
         </div>
 
@@ -41,7 +43,7 @@ const Footer = () => (
           <p className="text-sm text-background/70 mb-1">Registered Office: 197 King Street, Aberdeen, Scotland, AB24 5AH</p>
           <p className="text-sm text-background/70 mb-4">Tours operate from Edinburgh</p>
           <div className="flex gap-4">
-            <a href="https://www.facebook.com/p/Eddies-travel-Edin-limited-61553006424412/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-background/60 hover:text-primary transition-colors">
+            <a href="https://www.facebook.com/EddiesTravelScotland" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-background/60 hover:text-primary transition-colors">
               <Facebook size={20} />
             </a>
             <a href="https://www.instagram.com/eddiestravelltd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-background/60 hover:text-primary transition-colors">

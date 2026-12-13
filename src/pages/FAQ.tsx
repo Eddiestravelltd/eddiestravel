@@ -73,7 +73,7 @@ const faqsByCategory: Record<string, { q: string; a: React.ReactNode }[]> = {
     },
     {
       q: "What is the cancellation policy?",
-      a: <>All tours are fully refundable if cancelled at least 7 days before departure. Cancellations within 7 days of departure are non-refundable. <Link to="/contact" className="text-primary hover:underline font-medium">Contact us</Link> directly for special circumstances.</>,
+      a: <>Day tours are fully refundable if cancelled at least 7 days before departure; multi-day tours at least 30 days before departure. Cancellations after those deadlines are non-refundable. <Link to="/contact" className="text-primary hover:underline font-medium">Contact us</Link> directly for special circumstances.</>,
     },
     {
       q: "Can I create a custom itinerary?",
