@@ -11,6 +11,7 @@ import vclassVehicle from "@/assets/vclass-vehicle.webp";
 const BOKUN_CHANNEL = "8b956080-fe7f-4205-be74-066b84ab2ed2";
 const BOKUN_EXPERIENCE: Record<string, number> = {
   "dunfermline-stirling-rosslyn": 825987,
+  "st-andrews-whisky-day-tour": 1235296,
   "private-loch-ness-highlands": 752742,
   "loch-lomond-stirling-kelpies": 1383799,
   "isle-of-skye": 1383719,

@@ -49,6 +49,26 @@ export const tours: Tour[] = [
     type: "day",
   },
   {
+    slug: "st-andrews-whisky-day-tour",
+    title: "Private St Andrews & Whisky Day Tour from Edinburgh",
+    duration: "1 Day (9 hours)",
+    price: "£795",
+    usdApprox: "1,034",
+    directSaving: "Book direct and save £295 — booking platforms charge £1,090 for this same tour.",
+    vehicle: "6-seater Mercedes V-Class",
+    image: "/images/st-andrews-pilgrimage.webp",
+    shortDescription:
+      "Edinburgh hotel pickup at 08:30 for St Andrews, the home of golf. Walk the Old Course and Swilcan Bridge, see the Cathedral ruins and Castle, enjoy free time in town, then visit Kingsbarns Distillery (entry and tasting not included). Private tour for up to 6 guests.",
+    highlights: [
+      "Old Course & Swilcan Bridge",
+      "St Andrews Cathedral ruins",
+      "St Andrews Castle",
+      "Free time in St Andrews town",
+      "Kingsbarns Distillery (entry/tasting not included)",
+    ],
+    type: "day",
+  },
+  {
     slug: "edinburgh-cruise-shore-excursion",
     title: "Edinburgh Cruise Shore Excursion",
     duration: "6 hours",
