@@ -17,7 +17,7 @@ const Terms = () => (
         </div>
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Prices</h2>
-          <p>All tour prices are per group (the whole vehicle), not per person, and are charged in GBP. US dollar figures shown on this website are approximate, for guidance only. Standard tours carry a maximum of 6 guests in a Mercedes V-Class or equivalent. Groups of 7–16 travel by 16-seat minibus and are quoted separately.</p>
+          <p>All tour prices are per group (the whole vehicle), not per person, and are charged in GBP. US dollar figures shown on this website are approximate, for guidance only. Standard tours carry a maximum of 6 guests in a Mercedes V-Class or equivalent. For larger groups, there is a possibility we could arrange a 16-seat minibus with a large luggage boot, subject to early booking, price to be confirmed.</p>
         </div>
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Booking</h2>

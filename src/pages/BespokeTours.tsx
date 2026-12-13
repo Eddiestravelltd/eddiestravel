@@ -353,7 +353,7 @@ const BespokeTours = () => {
               Need a <span className="text-primary">Larger Vehicle</span>?
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              For groups of 7–16 passengers, we also have access to a premium 16-seat Mercedes minibus — perfect for larger families, corporate groups or friends travelling together. Please contact us for a tailored quote.
+              For larger groups of 7–16 passengers, there is a possibility we could arrange a 16-seat minibus with a large luggage boot — perfect for larger families, corporate groups or friends travelling together — subject to early booking, price to be confirmed. Please contact us well in advance.
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">

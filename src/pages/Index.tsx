@@ -156,7 +156,7 @@ const Index = () => {
                Every journey is made in a premium Mercedes V-Class or equivalent people carrier — spacious, comfortable and immaculately maintained. With a maximum of 6 passengers, complimentary bottled water and door-to-door pick-up, you'll travel Scotland the way it deserves to be explored.
              </p>
              <p className="text-sm text-muted-foreground mb-4">
-               If a larger vehicle is required, a 16-seat minibus can be provided. Minibus pricing will be quoted separately.
+               For larger groups, there is a possibility we could arrange a 16-seat minibus with a large luggage boot, subject to early booking, price to be confirmed.
              </p>
             <Link
               to="/curated-tours"

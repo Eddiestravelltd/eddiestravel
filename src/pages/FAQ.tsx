@@ -29,7 +29,7 @@ const faqsByCategory: Record<string, { q: string; a: React.ReactNode }[]> = {
   "tour-details": [
     {
       q: "How many people are in each tour group?",
-      a: "Our tours are genuinely small-group: a maximum of 6 guests (Mercedes V-Class). For larger groups of 7–16 guests we can arrange a 16-seat minibus on a separate quote. This means personal attention, flexible stops and a relaxed pace.",
+      a: "Our tours are genuinely small-group: a maximum of 6 guests (Mercedes V-Class). For larger groups, there is a possibility we could arrange a 16-seat minibus with a large luggage boot, subject to early booking, price to be confirmed. This means personal attention, flexible stops and a relaxed pace.",
     },
     {
       q: "Do you provide pick-up and drop-off?",
