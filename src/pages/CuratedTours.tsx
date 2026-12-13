@@ -200,7 +200,7 @@ const CuratedTours = () => {
                 </li>
               </ul>
               <p className="text-sm text-muted-foreground">
-                If a larger vehicle is required, a 16-seat minibus can be provided. Minibus pricing will be quoted separately — please <a href="/contact" className="text-primary hover:underline">get in touch</a> for details.
+                For larger groups, there is a possibility we could arrange a 16-seat minibus with a large luggage boot, subject to early booking, price to be confirmed — please <a href="/contact" className="text-primary hover:underline">get in touch</a> for details.
               </p>
             </div>
           </div>
