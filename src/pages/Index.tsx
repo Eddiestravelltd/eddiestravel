@@ -34,7 +34,7 @@ const Index = () => {
   return (
     <Layout>
       <SEO
-        title="Eddie's Travel Scotland | Small-Group Tours & Bespoke Scottish Experiences"
+        title="Private Scotland Tours from Edinburgh | Eddie's Travel Scotland"
         description="Explore Scotland with Eddie's Travel. Private small-group tours through the Highlands, Isle of Skye, Loch Ness, Orkney and beyond. Personal guide, luxury Mercedes transport, door-to-door service from Edinburgh."
         canonical="https://www.eddiestravel.co.uk/"
       />

@@ -56,7 +56,7 @@ const SEO = ({ title, description, canonical, ogImage, ogType = "website" }: SEO
     link.setAttribute("href", url);
 
     return () => {
-      document.title = "Eddie's Travel Scotland | Small-Group Tours & Bespoke Scottish Experiences";
+      document.title = "Private Scotland Tours from Edinburgh | Eddie's Travel Scotland";
     };
   }, [title, description, canonical, ogImage, ogType]);
 
