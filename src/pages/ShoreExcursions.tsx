@@ -43,8 +43,8 @@ const ShoreExcursions = () => {
   return (
     <Layout>
       <SEO
-        title="Shore Excursions Scotland | Cruise Port Tours from Edinburgh, Glasgow & Dundee"
-        description="Shore excursions from Edinburgh, Glasgow and Dundee cruise ports. Private small-group tours with professional driver-guide and luxury Mercedes transport. Contact us for pricing."
+        title="Edinburgh Cruise Shore Excursion | Private Day Trip from South Queensferry & Newhaven"
+        description="Private Edinburgh shore excursion for cruise passengers, £695 per group (up to 6 guests) in a Mercedes V-Class. Pickup at South Queensferry or Newhaven, Edinburgh Old Town and Royal Mile with Rosslyn Chapel option, back to your ship in good time."
         canonical="https://www.eddiestravel.co.uk/shore-excursions"
       />
 
@@ -65,6 +65,9 @@ const ShoreExcursions = () => {
           </h1>
           <p className="text-white/80 text-lg max-w-xl mx-auto">
             Step off the ship and into the real Scotland — private tours from Edinburgh, Glasgow and Dundee.
+          </p>
+          <p className="text-white font-semibold text-base sm:text-lg mt-5">
+            £695 per group · up to 6 guests · Mercedes V-Class · back-to-ship timing built in
           </p>
         </div>
       </section>
@@ -162,21 +165,31 @@ const ShoreExcursions = () => {
         </div>
       </section>
 
-      {/* CTA */}
+      {/* Booking CTA */}
       <section className="section-padding">
         <div className="container-narrow mx-auto max-w-2xl text-center">
           <h2 className="font-heading text-3xl font-bold mb-4">
-            Interested? <span className="text-primary">Get in Touch</span>
+            Book Your <span className="text-primary">Shore Excursion</span>
           </h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            Shore excursion pricing depends on your port, group size and chosen itinerary. Please contact us for a personalised quote — we'd love to help you plan an unforgettable day in Scotland.
+            £695 per group for up to 6 guests — one private vehicle, your party only. Free cancellation up to 7 days before your port day. Tell us your ship and sailing time and we will build the day around it.
           </p>
-          <Link
-            to="/contact"
-            className="inline-flex items-center justify-center px-8 py-3 rounded-md bg-accent text-accent-foreground font-semibold text-sm hover:bg-gold-hover transition-colors"
-          >
-            Contact Us for Pricing
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <button
+              className="bokunButton inline-flex items-center justify-center px-8 py-3 rounded-md bg-accent text-accent-foreground font-semibold text-sm hover:bg-gold-hover transition-colors border-none cursor-pointer"
+              id="bokun_edinburgh_cruise_shore_excursion"
+              data-src="https://widgets.bokun.io/online-sales/8b956080-fe7f-4205-be74-066b84ab2ed2/experience/1384186?partialView=1"
+              data-testid="widget-book-button"
+            >
+              Book This Tour
+            </button>
+            <Link
+              to="/contact?tour=Edinburgh%20Cruise%20Shore%20Excursion"
+              className="inline-flex items-center justify-center px-8 py-3 rounded-md border border-border text-foreground font-medium text-sm hover:bg-muted transition-colors"
+            >
+              Or message Eddie first
+            </Link>
+          </div>
         </div>
       </section>
     </Layout>
