@@ -102,7 +102,7 @@ const Index = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {[
               { img: tours.find((t) => t.slug === "private-glencoe-day-tour")?.image, alt: "Scottish Highlands glen and mountains", title: "Highlands & Islands", link: "/curated-tours" },
-              { img: tours.find((t) => t.slug === "st-andrews-whisky-day-tour")?.image, alt: "Whisky distillery in Scotland", title: "Private Whisky Tours", link: "/curated-tours" },
+              { img: tours.find((t) => t.slug === "islay-tour")?.image, alt: "Whisky distillery in Scotland", title: "Private Whisky Tours", link: "/curated-tours" },
               { img: tours.find((t) => t.slug === "st-andrews-whisky-day-tour")?.image, alt: "St Andrews Old Course and Swilcan Bridge", title: "Golf & Chauffeur", link: "/golf-tours" },
               { img: tours.find((t) => t.slug === "edinburgh-cruise-shore-excursion")?.image, alt: "Cruise ship under the Forth Bridge near Edinburgh", title: "Shore Excursions", link: "/shore-excursions" },
             ].map((c) => (

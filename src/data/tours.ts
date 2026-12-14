@@ -54,7 +54,7 @@ export const tours: Tour[] = [
     duration: "1 Day (up to 10 hours)",
     price: "£695",
     usdApprox: "904",
-    directSaving: "Book direct and save £295 — booking platforms charge £1,090 for this same tour.",
+    directSaving: "Book direct and save £255 — booking platforms charge £950 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: "/images/st-andrews-pilgrimage.webp",
     shortDescription:
@@ -93,7 +93,7 @@ export const tours: Tour[] = [
     duration: "1 Day (9 hours 30 min)",
     price: "£695",
     usdApprox: "904",
-    directSaving: "Book direct and save £295 — booking platforms charge £1,090 for this same tour.",
+    directSaving: "Book direct and save £255 — booking platforms charge £950 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlencoeSisters,
     shortDescription:
