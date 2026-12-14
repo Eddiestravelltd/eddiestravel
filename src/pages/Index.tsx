@@ -51,11 +51,11 @@ const Index = () => {
             Curated Tours & Bespoke Travelling Experiences
           </p>
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6">
-            Discover Scotland <br />
-            <span className="text-primary">Your Way</span>
+            Private Scotland Tours, <br />
+            <span className="text-primary">Designed Around You</span>
           </h1>
           <p className="text-primary-foreground/80 text-lg sm:text-xl mb-8 max-w-xl mx-auto font-light">
-            Small-group tours led by a local expert. From the Highlands to the Hebrides, every journey is personal.
+            Your own driver-guide. Your own itinerary. Your Scotland.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -71,6 +71,16 @@ const Index = () => {
               Contact Us
             </Link>
           </div>
+          <div className="mt-10 flex items-center justify-center gap-4">
+            <img
+              src={vclassVehicle}
+              alt="Eddie's Mercedes V-Class in the Scottish Highlands"
+              className="w-28 h-16 object-cover rounded-md border border-primary-foreground/30 hidden sm:block"
+            />
+            <p className="text-primary-foreground/90 text-sm sm:text-base font-medium">
+              Your vehicle: Mercedes V-Class · Up to 6 Guests · Edinburgh Hotel Pick-Up
+            </p>
+          </div>
         </div>
       </section>
 
@@ -80,6 +90,32 @@ const Index = () => {
           Book Direct &amp; Save — no booking platform fees. Best price guaranteed when you book on this website.
         </p>
       </div>
+
+      {/* Explore Categories */}
+      <section className="section-padding">
+        <div className="container-narrow mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="font-heading text-3xl sm:text-4xl font-bold mb-4">
+              Explore Our <span className="text-primary">Private Experiences</span>
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {[
+              { img: tours.find((t) => t.slug === "private-glencoe-day-tour")?.image, alt: "Scottish Highlands glen and mountains", title: "Highlands & Islands", link: "/curated-tours" },
+              { img: tours.find((t) => t.slug === "st-andrews-whisky-day-tour")?.image, alt: "Whisky distillery in Scotland", title: "Private Whisky Tours", link: "/curated-tours" },
+              { img: tours.find((t) => t.slug === "st-andrews-whisky-day-tour")?.image, alt: "St Andrews Old Course and Swilcan Bridge", title: "Golf & Chauffeur", link: "/golf-tours" },
+              { img: tours.find((t) => t.slug === "edinburgh-cruise-shore-excursion")?.image, alt: "Cruise ship under the Forth Bridge near Edinburgh", title: "Shore Excursions", link: "/shore-excursions" },
+            ].map((c) => (
+              <Link key={c.title} to={c.link} className="group block">
+                <div className="overflow-hidden rounded-lg">
+                  <img src={c.img} alt={c.alt} className="w-full aspect-[16/10] object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+                </div>
+                <h3 className="font-heading text-xl font-semibold mt-3 group-hover:text-primary transition-colors">{c.title}</h3>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Why Choose Eddie's */}
       <section className="section-padding bg-section-alt">
