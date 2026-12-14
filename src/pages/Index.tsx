@@ -52,7 +52,7 @@ const Index = () => {
           </p>
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6">
             Private Scotland Tours, <br />
-            <span className="text-primary">Designed Around You</span>
+            <span className="text-[#E4C18A]">Designed Around You</span>
           </h1>
           <p className="text-primary-foreground/80 text-lg sm:text-xl mb-8 max-w-xl mx-auto font-light">
             Your own driver-guide. Your own itinerary. Your Scotland.
@@ -91,6 +91,23 @@ const Index = () => {
         </p>
       </div>
 
+      {/* Trust strip */}
+      <section className="border-b border-border bg-background">
+        <div className="container-narrow mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6 px-4 py-8 text-center">
+          {[
+            { title: "Based in Scotland Since 2000", desc: "Deep local knowledge, not a script" },
+            { title: "Luxury Mercedes V-Class", desc: "Up to 6 guests, Edinburgh hotel pick-up" },
+            { title: "Private Tours Only", desc: "Never shared with strangers" },
+            { title: "English & Mandarin Driver-Guide", desc: "You talk to Eddie directly" },
+          ].map((item) => (
+            <div key={item.title}>
+              <p className="font-heading font-semibold">{item.title}</p>
+              <p className="text-sm text-muted-foreground mt-1">{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Explore Categories */}
       <section className="section-padding">
         <div className="container-narrow mx-auto">
@@ -101,16 +118,18 @@ const Index = () => {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {[
-              { img: tours.find((t) => t.slug === "private-glencoe-day-tour")?.image, alt: "Scottish Highlands glen and mountains", title: "Highlands & Islands", link: "/curated-tours" },
-              { img: tours.find((t) => t.slug === "islay-tour")?.image, alt: "Whisky distillery in Scotland", title: "Private Whisky Tours", link: "/curated-tours" },
-              { img: tours.find((t) => t.slug === "st-andrews-whisky-day-tour")?.image, alt: "St Andrews Old Course and Swilcan Bridge", title: "Golf & Chauffeur", link: "/golf-tours" },
-              { img: tours.find((t) => t.slug === "edinburgh-cruise-shore-excursion")?.image, alt: "Cruise ship under the Forth Bridge near Edinburgh", title: "Shore Excursions", link: "/shore-excursions" },
+              { img: tours.find((t) => t.slug === "private-glencoe-day-tour")?.image, alt: "Scottish Highlands glen and mountains", title: "Highlands & Islands", desc: "Dramatic landscapes, historic castles and Scotland's most spectacular islands on a private, tailor-made journey.", cta: "Explore Highlands Tours", link: "/curated-tours" },
+              { img: tours.find((t) => t.slug === "islay-tour")?.image, alt: "Whisky distillery in Scotland", title: "Private Whisky Tours", desc: "Speyside, Islay and Scotland's legendary distilleries with an experienced whisky driver-guide.", cta: "Explore Whisky Experiences", link: "/curated-tours#islay-tour" },
+              { img: tours.find((t) => t.slug === "st-andrews-whisky-day-tour")?.image, alt: "St Andrews Old Course and Swilcan Bridge", title: "Golf & Chauffeur", desc: "Premium golf transportation, airport transfers and bespoke golf journeys across Scotland.", cta: "Explore Golf Services", link: "/golf-tours" },
+              { img: tours.find((t) => t.slug === "edinburgh-cruise-shore-excursion")?.image, alt: "Cruise ship under the Forth Bridge near Edinburgh", title: "Shore Excursions", desc: "Make the most of your time ashore with private tours from Edinburgh, South Queensferry and Rosyth.", cta: "Explore Shore Excursions", link: "/shore-excursions" },
             ].map((c) => (
               <Link key={c.title} to={c.link} className="group block">
                 <div className="overflow-hidden rounded-lg">
                   <img src={c.img} alt={c.alt} className="w-full aspect-[16/10] object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
                 </div>
                 <h3 className="font-heading text-xl font-semibold mt-3 group-hover:text-primary transition-colors">{c.title}</h3>
+                <p className="text-sm text-muted-foreground mt-1 leading-relaxed">{c.desc}</p>
+                <p className="text-sm font-medium text-primary mt-2">{c.cta} →</p>
               </Link>
             ))}
           </div>
@@ -154,16 +173,28 @@ const Index = () => {
         <div className="container-narrow mx-auto">
           <div className="text-center mb-14">
             <h2 className="font-heading text-3xl sm:text-4xl font-bold mb-4">
-              <span className="text-primary">Curated</span> Tours
+              Featured <span className="text-primary">Private Tours</span>
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Hand-picked itineraries that showcase the very best of Scotland — from ancient castles to untamed coastlines.
+              Hand-picked itineraries that showcase the very best of Scotland — from ancient castles to untamed coastlines. Prices are per private vehicle, not per person, for up to 6 guests.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {featuredTours.map((tour) => (
               <TourCard key={tour.slug} tour={tour} />
             ))}
+          </div>
+          <div className="mt-10 rounded-lg border border-border bg-section-alt p-8 text-center">
+            <h3 className="font-heading text-2xl font-semibold mb-2">Bespoke Tours — Your Route, Your Pace</h3>
+            <p className="text-muted-foreground max-w-2xl mx-auto mb-6">
+              Want something beyond our standard tours? Tell Eddie where you dream of going and he will design the journey around you. Bespoke tours are quoted individually.
+            </p>
+            <Link
+              to="/bespoke-tours"
+              className="inline-flex items-center px-8 py-3 rounded-md bg-accent text-accent-foreground font-semibold text-sm hover:bg-gold-hover transition-colors"
+            >
+              Request a Quote
+            </Link>
           </div>
           <div className="text-center mt-10">
             <Link
@@ -199,6 +230,51 @@ const Index = () => {
               className="inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors"
             >
               Explore Our Tours →
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet Eddie */}
+      <section className="section-padding">
+        <div className="container-narrow mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-2 gap-4">
+            <img
+              src="/images/eddie-vclass.webp"
+              alt="Eddie Ding beside his Mercedes V-Class on Calton Hill, Edinburgh"
+              className="rounded-lg w-full object-cover aspect-[4/3] col-span-2"
+              loading="lazy"
+            />
+            <img
+              src="/images/eddie-whisky.webp"
+              alt="Eddie Ding nosing a dram of Scotch whisky"
+              className="rounded-lg w-full object-cover aspect-[3/4]"
+              loading="lazy"
+            />
+            <div className="flex items-center">
+              <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">
+                "You don't book a company. You book me — I plan your day, drive you myself, and look after you from hotel pickup to drop-off."
+              </p>
+            </div>
+          </div>
+          <div>
+            <h2 className="font-heading text-3xl sm:text-4xl font-bold mb-4">
+              Meet Eddie — <span className="text-primary">Your Personal Driver-Guide</span>
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Based in Scotland since 2000 and guiding for 9 years, Eddie combines deep local knowledge, professional driving and a genuine passion for Scottish history, culture and whisky.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              He has hosted international travellers, whisky enthusiasts, VIP guests and business delegations — and still drives every tour himself, in his own Mercedes V-Class, for a maximum of 6 guests.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              From the Highlands to the distilleries of Speyside and Islay, every journey is designed around your interests, your pace and your preferences.
+            </p>
+            <Link
+              to="/about"
+              className="inline-flex items-center px-6 py-2.5 rounded-md bg-accent text-accent-foreground font-medium text-sm hover:bg-gold-hover transition-colors"
+            >
+              More About Eddie →
             </Link>
           </div>
         </div>

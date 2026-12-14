@@ -5,7 +5,8 @@ import logo from "@/assets/logo.png";
 
 const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/curated-tours", label: "Curated Tours" },
+  { to: "/curated-tours", label: "Private Tours" },
+  { to: "/curated-tours#islay-tour", label: "Whisky Tours" },
   { to: "/bespoke-tours", label: "Bespoke Tours" },
   { to: "/golf-tours", label: "Golf Tours" },
   { to: "/shore-excursions", label: "Shore Excursions" },
@@ -27,7 +28,7 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden md:flex items-center gap-5 xl:gap-8">
           {navLinks.map((link) => (
             <li key={link.to}>
               <Link
