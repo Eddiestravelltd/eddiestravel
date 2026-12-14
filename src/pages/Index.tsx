@@ -240,13 +240,13 @@ const Index = () => {
         <div className="container-narrow mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="grid grid-cols-2 gap-4">
             <img
-              src="/images/eddie-vclass.webp"
+              src="/images/eddie-vclass.jpg"
               alt="Eddie Ding beside his Mercedes V-Class on Calton Hill, Edinburgh"
               className="rounded-lg w-full object-cover aspect-[4/3] col-span-2"
               loading="lazy"
             />
             <img
-              src="/images/eddie-whisky.webp"
+              src="/images/eddie-whisky.jpg"
               alt="Eddie Ding nosing a dram of Scotch whisky"
               className="rounded-lg w-full object-cover aspect-[3/4]"
               loading="lazy"
