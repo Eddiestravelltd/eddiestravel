@@ -71,14 +71,14 @@ export const tours: Tour[] = [
   {
     slug: "edinburgh-cruise-shore-excursion",
     title: "Edinburgh Cruise Shore Excursion",
-    duration: "6 hours",
+    duration: "1 Day",
     price: "£695",
     usdApprox: "904",
-    directSaving: "Book direct and save £150 — booking platforms charge £650 for this same tour.",
+    directSaving: "Book direct for our best price — no platform fees, ever.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourEdinburgh,
     shortDescription:
-      "A private 6-hour shore excursion from South Queensferry or Newhaven cruise terminal. See Edinburgh Old Town and the Royal Mile, with the option of Rosslyn Chapel, and return to your ship in good time — back-to-ship timing is built into the day.",
+      "A private day shore excursion from South Queensferry or Newhaven cruise terminal. See Edinburgh Old Town and the Royal Mile, with the option of Rosslyn Chapel, and return to your ship in good time — back-to-ship timing is built into the day.",
     highlights: [
       "Pickup at South Queensferry or Newhaven pier",
       "Edinburgh Old Town & Royal Mile",
