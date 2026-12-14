@@ -119,7 +119,7 @@ export const golfTransferServices: GolfTransferService[] = [
       "Professional local drivers",
       "Meet-and-greet service available",
     ],
-    image: "/images/vip-golf-transfer.webp",
+    image: "/images/eddie-vclass.jpg",
   },
   {
     slug: "open-championship-transport",
