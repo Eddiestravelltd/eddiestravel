@@ -23,7 +23,7 @@ const Footer = () => (
           <ul className="space-y-2 text-sm text-background/70">
             <li><Link to="/curated-tours" className="hover:text-primary transition-colors">Curated Tours</Link></li>
             <li><Link to="/bespoke-tours" className="hover:text-primary transition-colors">Bespoke Tours</Link></li>
-            <li><Link to="/golf-tours" className="hover:text-primary transition-colors">Golf Tours</Link></li>
+            <li><Link to="/golf-tours" className="hover:text-primary transition-colors">Golf Transfers</Link></li>
             <li><Link to="/shore-excursions" className="hover:text-primary transition-colors">Shore Excursions</Link></li>
             <li><Link to="/about" className="hover:text-primary transition-colors">About Us</Link></li>
             <li><Link to="/faq" className="hover:text-primary transition-colors">FAQs</Link></li>

@@ -8,7 +8,7 @@ const navLinks = [
   { to: "/curated-tours", label: "Private Tours" },
   { to: "/curated-tours#islay-tour", label: "Whisky Tours" },
   { to: "/bespoke-tours", label: "Bespoke Tours" },
-  { to: "/golf-tours", label: "Golf Tours" },
+  { to: "/golf-tours", label: "Golf Transfers" },
   { to: "/shore-excursions", label: "Shore Excursions" },
   { to: "/about", label: "About" },
   { to: "/faq", label: "FAQs" },
