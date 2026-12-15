@@ -20,7 +20,7 @@ export const golfTours: GolfTour[] = [
       "Visit the legendary Old Course",
       "Walk across the Swilcan Bridge",
       "Explore St Andrews town and university",
-      "Visit the British Golf Museum (Optional)",
+      "Visit the British Golf Museum (optional — admission fee not included)",
       "Luxury executive transport",
       "Flexible itinerary tailored to your interests",
     ],
