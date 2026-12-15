@@ -249,6 +249,7 @@ export const tours: Tour[] = [
       "Venture to the Outer Hebrides — the Callanish Standing Stones, Luskentyre Beach and Arnol Blackhouse — with Highland stops at Glencoe, a Loch Ness cruise, Culloden and whisky tasting in the Cairngorms.",
     highlights: [
       "Glencoe & Loch Ness cruise",
+      "Scenic ferry to the Outer Hebrides",
       "Ullapool & Stornoway",
       "Callanish Standing Stones",
       "Luskentyre Beach",

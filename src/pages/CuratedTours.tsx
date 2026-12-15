@@ -147,7 +147,7 @@ const CuratedTours = () => {
                   {tour.requiresFerry && (
                     <div className="flex items-start gap-2 bg-accent/10 border border-accent/30 rounded-md p-3 mb-4">
                       <AlertTriangle size={16} className="text-accent mt-0.5 shrink-0" />
-                      <p className="text-sm text-foreground">Ferry tickets are not included and will be charged in addition to the tour price.</p>
+                      <p className="text-sm text-foreground">Ferry tickets are not included in the tour price. We will book the ferries on your behalf and charge the ferry fares at cost, in addition to the tour price.</p>
                     </div>
                   )}
                   {tour.slug === "isle-of-skye" && (
