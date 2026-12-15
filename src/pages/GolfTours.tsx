@@ -116,7 +116,7 @@ const GolfTours = () => {
             to="/contact"
             className="inline-flex items-center justify-center px-8 py-3 rounded-md bg-accent text-accent-foreground font-semibold text-sm hover:bg-gold-hover transition-colors"
           >
-            Contact Us for Pricing
+            Request a Quote
           </Link>
         </div>
       </section>
