@@ -11,6 +11,7 @@ import GolfTours from "./pages/GolfTours";
 import About from "./pages/About";
 import FAQ from "./pages/FAQ";
 import Terms from "./pages/Terms";
+import Links from "./pages/Links";
 import Privacy from "./pages/Privacy";
 import Contact from "./pages/Contact";
 import Blog from "./pages/Blog";
@@ -38,6 +39,7 @@ const App = () => (
           <Route path="/about" element={<About />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/terms" element={<Terms />} />
+          <Route path="/links" element={<Links />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/blog" element={<Blog />} />
