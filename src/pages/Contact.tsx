@@ -81,8 +81,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm font-medium mb-1">Email</p>
-                    <a href="mailto:eddiestravel@outlook.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                      eddiestravel@outlook.com
+                    <a href="mailto:info@eddiestravel.co.uk" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                      info@eddiestravel.co.uk
                     </a>
                   </div>
                 </div>
@@ -116,7 +116,7 @@ const Contact = () => {
                 For the fastest response, email us directly with your preferred dates and tour choice.
               </p>
               <a
-                href="mailto:eddiestravel@outlook.com?subject=Tour%20Booking%20Enquiry"
+                href="mailto:info@eddiestravel.co.uk?subject=Tour%20Booking%20Enquiry"
                 className="inline-flex items-center gap-2 px-5 py-2 rounded-md bg-accent text-accent-foreground text-sm font-medium hover:bg-gold-hover transition-colors"
               >
                 <Send size={14} /> Email Us
@@ -196,7 +196,7 @@ const Contact = () => {
                 {status === "error" && (
                   <p className="text-sm text-red-600">
                     Sorry, your message could not be sent. Please email us directly at{" "}
-                    <a href="mailto:eddiestravel@outlook.com" className="underline">eddiestravel@outlook.com</a>{" "}
+                    <a href="mailto:info@eddiestravel.co.uk" className="underline">info@eddiestravel.co.uk</a>{" "}
                     or message us on WhatsApp.
                   </p>
                 )}

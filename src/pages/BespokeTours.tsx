@@ -326,7 +326,7 @@ const BespokeTours = () => {
               {error &&
               <p className="text-sm text-red-600">
                 Sorry, your enquiry could not be sent. Please email us directly at{" "}
-                <a href="mailto:eddiestravel@outlook.com" className="underline">eddiestravel@outlook.com</a>{" "}
+                <a href="mailto:info@eddiestravel.co.uk" className="underline">info@eddiestravel.co.uk</a>{" "}
                 or message us on WhatsApp.
               </p>
               }

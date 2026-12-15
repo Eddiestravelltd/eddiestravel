@@ -13,7 +13,7 @@ const Terms = () => (
       <div className="space-y-8 text-muted-foreground leading-relaxed">
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Who we are</h2>
-          <p>Eddie's Travel Scotland is operated by Eddie's Travel Edin Limited, registered in Scotland No. SC742540. Registered office: 197 King Street, Aberdeen AB24 5AH. Tours operate from Edinburgh. Contact: eddiestravel@outlook.com · WhatsApp +44 7412 598775.</p>
+          <p>Eddie's Travel Scotland is operated by Eddie's Travel Edin Limited, registered in Scotland No. SC742540. Registered office: 197 King Street, Aberdeen AB24 5AH. Tours operate from Edinburgh. Contact: info@eddiestravel.co.uk · WhatsApp +44 7412 598775.</p>
         </div>
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Prices</h2>

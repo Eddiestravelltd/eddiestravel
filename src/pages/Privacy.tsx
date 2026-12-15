@@ -14,7 +14,7 @@ const Privacy = () => (
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">What we collect</h2>
           <ul className="list-disc list-inside space-y-2">
-            <li>Enquiry forms: your name, email, optional phone/WhatsApp number and message. Form submissions are delivered to our mailbox (eddiestravel@outlook.com) via Formspree.</li>
+            <li>Enquiry forms: your name, email, optional phone/WhatsApp number and message. Form submissions are delivered to our mailbox (info@eddiestravel.co.uk) via Formspree.</li>
             <li>Bookings: name, contact details and tour details you enter in our booking platform (Bokun). Card payments are handled by Stripe; we never see or store full card numbers.</li>
             <li>Messages: if you contact us by WhatsApp or email, we keep that conversation to manage your enquiry or booking.</li>
           </ul>
@@ -29,7 +29,7 @@ const Privacy = () => (
         </div>
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Your rights</h2>
-          <p>You can ask us to show, correct or delete the personal data we hold about you at any time: eddiestravel@outlook.com.</p>
+          <p>You can ask us to show, correct or delete the personal data we hold about you at any time: info@eddiestravel.co.uk.</p>
         </div>
       </div>
     </section>

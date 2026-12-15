@@ -38,7 +38,7 @@ const Footer = () => (
           <h4 className="font-heading text-sm font-semibold uppercase tracking-wider mb-4 text-background/80">
             Get in Touch
           </h4>
-          <p className="text-sm text-background/70 mb-1">eddiestravel@outlook.com</p>
+          <p className="text-sm text-background/70 mb-1">info@eddiestravel.co.uk</p>
           <p className="text-sm text-background/70 mb-1">07412 598775</p>
           <p className="text-sm text-background/70 mb-1">Registered Office: 197 King Street, Aberdeen, Scotland, AB24 5AH</p>
           <p className="text-sm text-background/70 mb-4">Tours operate from Edinburgh</p>

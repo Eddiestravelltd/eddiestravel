@@ -17,8 +17,8 @@ const external = [
   },
   {
     label: "Email Us",
-    sub: "eddiestravel@outlook.com",
-    href: "mailto:eddiestravel@outlook.com",
+    sub: "info@eddiestravel.co.uk",
+    href: "mailto:info@eddiestravel.co.uk",
     icon: Mail,
   },
   {
