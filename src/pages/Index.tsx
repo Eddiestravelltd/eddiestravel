@@ -253,7 +253,7 @@ const Index = () => {
             />
             <div className="flex items-center">
               <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">
-                "You don't book a company. You book me — I plan your day, drive you myself, and look after you from hotel pickup to drop-off."
+                "You don't book a company. You book me — I plan your day personally, and drive most tours myself. When I can't, one of my hand-picked driver-guides will look after you just as well."
               </p>
             </div>
           </div>
@@ -355,7 +355,7 @@ const Index = () => {
           <ul className="max-w-3xl mx-auto space-y-4 text-muted-foreground leading-relaxed">
             <li><strong className="text-foreground">Best price guaranteed</strong> — booking platforms add up to 27% commission. Book here and that money stays in your pocket.</li>
             <li><strong className="text-foreground">Free cancellation</strong> up to 7 days before your tour.</li>
-            <li><strong className="text-foreground">Talk to your driver-guide directly</strong> — message Eddie on WhatsApp, no call centres, no middlemen.</li>
+            <li><strong className="text-foreground">Talk to us directly</strong> — message Eddie on WhatsApp, no call centres, no middlemen.</li>
             <li><strong className="text-foreground">Your tour, your pace</strong> — the route can be tailored to you. Want a shorter day, more photo stops, or to skip the long drive to Loch Ness? Just ask Eddie. Door-to-door pickup from your Edinburgh hotel included.</li>
             <li><strong className="text-foreground">Small groups only</strong> — maximum 6 guests in our Mercedes V-Class.</li>
           </ul>
