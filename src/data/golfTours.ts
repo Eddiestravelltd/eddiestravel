@@ -42,57 +42,6 @@ export const golfTours: GolfTour[] = [
       "Customisable itinerary",
     ],
   },
-  {
-    slug: "golf-coast-of-scotland",
-    title: "Golf Coast of Scotland Tour",
-    tagline: "Play and Discover Scotland's Legendary Golf Coast",
-    duration: "2–3 Days",
-    image: "/images/golf-coast.webp",
-    description:
-      "Explore some of Scotland's finest links courses spanning the east coast; from renowned championship venues to obscure hidden gems. Enjoy great golf, beautiful coastal landscapes, quality accommodation and a taste of authentic Scottish charm.",
-    highlights: [
-      "St Andrews and surrounding championship courses",
-      "Scenic coastal touring",
-      "Luxury accommodation options",
-      "Private chauffeur service",
-      "Flexible golf and sightseeing schedule",
-      "Ideal for golfing groups and visiting enthusiasts",
-    ],
-  },
-  {
-    slug: "whisky-and-golf-experience",
-    title: "Scottish Whisky & Golf Experience",
-    tagline: "The Perfect Scottish Combination",
-    duration: "3 Days",
-    image: "/images/whisky-golf.webp",
-    description:
-      "Combine Scotland's remarkable golf courses with its world-famous whisky heritage by enjoying unforgettable rounds of golf, exploring renowned distilleries, enjoying private whisky tasting and uncovering the rich story behind Scotland's national drink.",
-    highlights: [
-      "Golf at selected championship and links courses",
-      "Distillery tours and whisky tastings",
-      "Luxury hotel accommodation",
-      "Scenic Highland and coastal routes",
-      "Private executive transport throughout",
-      "Tailored for individuals, couples, and groups",
-    ],
-  },
-  {
-    slug: "highlands-castles-and-golf",
-    title: "Highlands, Castles & Golf Tour",
-    tagline: "A Journey Through Scotland's Greatest Landscapes",
-    duration: "5 Days",
-    image: "/images/highlands-golf.webp",
-    description:
-      "Discover the best of Scotland through a mix of exceptional golf, historic castles, breath-taking Highland scenery and unique cultural experiences in a multi-day adventure that takes you to some of the country's most scenic destinations.",
-    highlights: [
-      "Championship golf courses",
-      "Historic castles and landmarks",
-      "Highland landscapes and lochs",
-      "Luxury accommodation throughout",
-      "Private chauffeur-guided touring",
-      "Bespoke itinerary options available",
-    ],
-  },
 ];
 
 export interface GolfTransferService {
