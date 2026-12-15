@@ -67,7 +67,7 @@ const ShoreExcursions = () => {
             Step off the ship and into the real Scotland — private tours from Edinburgh, Glasgow and Dundee.
           </p>
           <p className="text-white font-semibold text-base sm:text-lg mt-5">
-            £695 per group from Edinburgh ports (South Queensferry & Newhaven) · up to 6 guests · Mercedes V-Class · back-to-ship timing built in
+            £695 per group from South Queensferry, Newhaven, Rosyth & Dundee · up to 6 guests · Mercedes V-Class · back-to-ship timing built in
           </p>
         </div>
       </section>
@@ -172,7 +172,7 @@ const ShoreExcursions = () => {
             Book Your <span className="text-primary">Shore Excursion</span>
           </h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            £695 per group for up to 6 guests from Edinburgh ports (South Queensferry & Newhaven) — one private vehicle, your party only. Departures from Rosyth, Greenock (Glasgow) and Dundee are priced by route, as they involve considerably more driving — please enquire. Free cancellation up to 7 days before your port day. Tell us your ship and sailing time and we will build the day around it.
+            £695 per group for up to 6 guests from South Queensferry, Newhaven, Rosyth or Dundee — one private vehicle, your party only. Departures from Greenock (Glasgow) are priced by route, as the return drive adds 3–4 hours — please enquire. Free cancellation up to 7 days before your port day. Tell us your ship and sailing time and we will build the day around it.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <button
