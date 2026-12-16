@@ -1,42 +1,12 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
-import { supabase } from "@/integrations/supabase/client";
+import { blogPosts } from "@/data/blog";
 import { Calendar } from "lucide-react";
 import { format } from "date-fns";
 import blogHero from "@/assets/blog-hero.webp";
 
-interface BlogPost {
-  id: string;
-  title: string;
-  slug: string;
-  excerpt: string | null;
-  cover_image_url: string | null;
-  created_at: string;
-  published: boolean;
-}
-
 const Blog = () => {
-  const [posts, setPosts] = useState<BlogPost[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const fetchPosts = async () => {
-      const { data, error } = await supabase
-        .from("blog_posts" as any)
-        .select("id, title, slug, excerpt, cover_image_url, created_at, published")
-        .eq("published", true)
-        .order("created_at", { ascending: false });
-
-      if (!error && data) {
-        setPosts(data as unknown as BlogPost[]);
-      }
-      setLoading(false);
-    };
-    fetchPosts();
-  }, []);
-
   return (
     <Layout>
       <SEO
@@ -66,40 +36,34 @@ const Blog = () => {
       {/* Posts Grid */}
       <section className="section-padding">
         <div className="container-narrow mx-auto">
-          {loading ? (
-            <div className="text-center text-muted-foreground py-12">Loading articles…</div>
-          ) : posts.length === 0 ? (
+          {blogPosts.length === 0 ? (
             <div className="text-center text-muted-foreground py-12">
               <p className="text-lg">No articles yet — check back soon!</p>
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {posts.map((post) => (
+              {blogPosts.map((post) => (
                 <Link
-                  key={post.id}
+                  key={post.slug}
                   to={`/blog/${post.slug}`}
                   className="group bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg transition-shadow"
                 >
-                  {post.cover_image_url && (
-                    <div className="aspect-[16/9] overflow-hidden">
-                      <img
-                        src={post.cover_image_url}
-                        alt={post.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      />
-                    </div>
-                  )}
+                  <div className="aspect-[16/9] overflow-hidden">
+                    <img
+                      src={post.heroImage}
+                      alt={post.heroAlt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 text-xs text-muted-foreground mb-3">
                       <Calendar size={14} />
-                      <time>{format(new Date(post.created_at), "d MMMM yyyy")}</time>
+                      <time>{format(new Date(`${post.date}T00:00:00`), "d MMMM yyyy")}</time>
                     </div>
                     <h2 className="font-heading text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
                       {post.title}
                     </h2>
-                    {post.excerpt && (
-                      <p className="text-sm text-muted-foreground line-clamp-3">{post.excerpt}</p>
-                    )}
+                    <p className="text-sm text-muted-foreground line-clamp-3">{post.excerpt}</p>
                   </div>
                 </Link>
               ))}

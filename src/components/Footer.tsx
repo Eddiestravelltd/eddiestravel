@@ -27,6 +27,7 @@ const Footer = () => (
             <li><Link to="/shore-excursions" className="hover:text-primary transition-colors">Shore Excursions</Link></li>
             <li><Link to="/about" className="hover:text-primary transition-colors">About Us</Link></li>
             <li><Link to="/faq" className="hover:text-primary transition-colors">FAQs</Link></li>
+            <li><Link to="/blog" className="hover:text-primary transition-colors">Blog</Link></li>
             <li><Link to="/contact" className="hover:text-primary transition-colors">Contact</Link></li>
             <li><Link to="/terms" className="hover:text-primary transition-colors">Terms &amp; Conditions</Link></li>
             <li><Link to="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link></li>
