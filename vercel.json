@@ -1,6 +1,1 @@
-{
-  "rewrites": [
-    { "source": "/(.*)",
-      "destination": "/"}
-  ]
-}
+{"redirects":[{"destination":"/links","permanent":true,"source":"/link"}],"rewrites":[{"destination":"/","source":"/(.*)"}]}
