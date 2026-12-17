@@ -66,6 +66,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Rosslyn Chapel is small, and entry is controlled to protect it. Visits run on timed entry slots, and tickets should be booked online in advance — in the busy months, popular slots fill up, and turning up without a booking can mean a long wait or a wasted journey. The last entry slot of the day runs from 15:30 to 17:00, and the chapel is closed on Sundays, so a Sunday visit simply is not possible. Allow around ninety minutes inside: long enough to take in the carvings properly, hear the story of the place, and enjoy the grounds.",
           "That timed slot shapes any day built around the chapel. On our Rosslyn day tour, the whole day is timed around your entry slot — the other stops are arranged to fit it, and we will advise you which slot to book before you buy your tickets. Chapel admission is booked by guests directly with the chapel; it is not included in the tour price, and booking the slot we suggest keeps the day running in the right order.",
+          "If you are joining our Rosslyn day tour, we recommend booking two timed entries in advance: Stirling Castle for the 12:00–12:30 slot, and Rosslyn Chapel for around 15:30–16:00, within the chapel's last entry slot of the day (15:30–17:00). Admission to both places is paid by guests and is not included in the tour price, and booking these slots in advance helps the day run to time.",
         ],
       },
       {
