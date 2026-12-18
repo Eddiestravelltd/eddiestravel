@@ -35,6 +35,84 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "st-andrews-from-edinburgh-day-trip",
+    title: "St Andrews from Edinburgh: A Day Trip to the Home of Golf",
+    date: "2026-12-18",
+    author: "Eddie's Travel Scotland",
+    excerpt:
+      "The Home of Golf, a ruined cathedral, Scotland's oldest university and a dram at a Fife distillery — St Andrews packs a remarkable amount into one small town. Here is how to make a day of it from Edinburgh.",
+    metaDescription:
+      "St Andrews day trip guide from Edinburgh: walking the Old Course and Swilcan Bridge, the Cathedral and Castle, free time in the old town, and a Kingsbarns, Lindores Abbey or Eden Mill distillery visit on a private tour.",
+    heroImage: "/images/st-andrews-pilgrimage.webp",
+    heroAlt: "St Andrews in Fife, the Home of Golf, visited on the St Andrews day tour from Edinburgh",
+    sections: [
+      {
+        paragraphs: [
+          "Ninety minutes or so north-east of Edinburgh, across the Firth of Forth in the Kingdom of Fife, sits a small town with an outsized place in the world's imagination. St Andrews is known everywhere as the Home of Golf — but golf is only part of its story. This was once one of Scotland's great religious centres, home to its largest cathedral, and it remains the home of Scotland's oldest university, founded in 1413.",
+          "What makes St Andrews such a satisfying day trip is how much is packed into a few walkable streets. The famous links, the cathedral ruins, the castle, the university quads and the harbour all sit within an easy stroll of each other, with the long sweep of the West Sands beach beyond. Nothing needs to be rushed, and there is plenty left over for coffee, bookshops and ice cream.",
+          "This guide covers the highlights — the Old Course, the cathedral and castle, free time in the old town — plus the Fife distillery visit that rounds off our day tour, and the practical side of getting there from Edinburgh.",
+        ],
+      },
+      {
+        heading: "The Home of Golf: Walking the Old Course",
+        paragraphs: [
+          "Golf has been played on the links at St Andrews since the 1400s, and the Old Course is among the oldest and most revered courses in the world. The Open Championship has been staged here more often than at any other venue, and the Royal and Ancient Golf Club — founded in 1754 — has its clubhouse behind the first tee. For golfers, this modest stretch of public linksland is close to sacred ground.",
+          "Our visit is on foot. We walk out along the opening and closing holes to the Swilcan Bridge, the small stone bridge over the Swilcan Burn on the 18th fairway, where generations of Open champions have paused for photographs on their way up the last hole. It is the classic St Andrews picture, and standing on the bridge, with the clubhouse behind you and the town beyond, you get the whole story of the place in a single view.",
+          "A word on what this visit is — and is not. It is a sightseeing walk, not a round of golf: we do not arrange tee times or green fees, and none are needed to enjoy the Old Course from the paths and the bridge. And if your day falls on a Sunday, you may find the course at rest — on most Sundays no golf is played, and the fairways open to walkers, prams and dogs like a public park.",
+        ],
+      },
+      {
+        heading: "Cathedral, Castle and Scotland's Oldest University",
+        paragraphs: [
+          "Long before golf made it famous, St Andrews was a place of pilgrimage. Its cathedral, consecrated in 1318 in the presence of Robert the Bruce, was the largest church in Scotland, and its ruins still dominate the east end of town — two great gable ends and a long, grassy nave open to the sky. Beside it stands the much older St Rule's Tower, built in the 1100s; visitors can climb its spiral stair for views over the town, the harbour and the coast.",
+          "A short walk along the shore brings you to St Andrews Castle, the fortified palace of the town's bishops and archbishops. It saw sieges, plots and the murder of a cardinal, and its most unusual survivals are the siege mine and countermine tunnels dug beneath it in the 1540s. On our tour the castle is seen from outside; if you would like to go in, entry is optional and paid by guests — approximately £10 per adult booked online, or £11 in person.",
+          "The third strand of the town is its university, founded in 1413 — the oldest in Scotland and third oldest in the English-speaking world. Its quads and chapels thread through the town centre, and its students, some in the traditional red gowns, are part of the street life. Your free time in town is for exactly this: wandering the three historic streets — North, South and Market — finding lunch, and perhaps walking out to the West Sands, the two-mile beach made famous by the opening sequence of Chariots of Fire.",
+        ],
+      },
+      {
+        heading: "One More Stop: A Fife Distillery",
+        paragraphs: [
+          "After your free time in St Andrews, the day finishes with a visit to one Fife distillery — Kingsbarns, Lindores Abbey or Eden Mill — chosen subject to availability and your preference. Distillery admission and tasting are not included in the tour price and are paid by guests directly: approximately £23–£27 per person at Kingsbarns, £25 at Lindores Abbey and £26 at Eden Mill, with prices subject to change.",
+          "Each has its own character. Kingsbarns is a single malt distillery in a converted farm steading a few miles south of St Andrews, near the village of the same name. Eden Mill, at Guardbridge just outside the town, is St Andrews' own distillery, known for both whisky and gin. Lindores Abbey, over at Newburgh on the River Tay, has the deepest roots of all: in 1494 the Exchequer Rolls recorded 'eight bolls of malt to Friar John Cor, to make aqua vitae' for King James IV — the earliest written record of whisky distillation in Scotland — and the modern distillery stands beside the abbey ruins.",
+          "Which one suits you depends on the day and your taste, and we will help you choose when you book. The distillery booking time also sets the shape of the afternoon, which is why the tour runs up to ten hours rather than to a fixed clock.",
+        ],
+      },
+      {
+        heading: "Visiting St Andrews from Edinburgh",
+        paragraphs: [
+          "St Andrews has no railway station of its own — trains from Edinburgh run to Leuchars, about ten minutes away, where you change to a bus or taxi for the last stretch. It works, but between connections and the walk from the bus station, the journey eats into the day at both ends, and the distilleries sit out in the Fife countryside, beyond easy reach of the bus routes.",
+          "A private tour keeps it simple. We collect you from your Edinburgh hotel at 08:30 and cover the whole day — the Old Course, the cathedral and castle, free time in town and one distillery — in a Mercedes V-Class for up to six guests, for up to ten hours depending on the distillery booking time. Eddie plans every tour personally and drives most of them himself — he has lived in Scotland since 2000 — and when he cannot be there, a hand-picked driver-guide takes the wheel. The St Andrews day tour is £695 per group when you book direct; the same tour is £950 on the booking platforms.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Can we play golf on the Old Course?",
+        answer:
+          "No — this tour visits the Old Course as a sightseeing walk: the fairways, the 18th hole and the Swilcan Bridge. We do not arrange tee times or green fees. You do not need to be a golfer to enjoy it.",
+      },
+      {
+        question: "Is distillery admission included in the tour?",
+        answer:
+          "No. The tour includes one distillery visit — Kingsbarns, Lindores Abbey or Eden Mill, subject to availability and your preference — but admission and tasting are paid by guests directly, at approximately £23–£27 per person at Kingsbarns, £25 at Lindores Abbey and £26 at Eden Mill (prices subject to change). St Andrews Castle entry, if you choose to go in, is likewise paid by guests: approximately £10 per adult online or £11 in person.",
+      },
+      {
+        question: "How long is the tour, and how many guests can come?",
+        answer:
+          "Up to 10 hours, with Edinburgh hotel pickup at 08:30. It is a private tour for a maximum of 6 guests, in a Mercedes V-Class. The price is £695 per group — not per person.",
+      },
+    ],
+    tourCta: {
+      heading: "See St Andrews on a Private Day Tour",
+      blurb:
+        "Our Private St Andrews & Whisky Day Tour links the Old Course and Swilcan Bridge with the cathedral ruins, the castle, free time in the old town and a visit to one Fife distillery — Kingsbarns, Lindores Abbey or Eden Mill.",
+      priceNote: "£695 per group · up to 10 hours · private, maximum 6 guests · Edinburgh hotel pickup",
+      pagePath: "/curated-tours#st-andrews-whisky-day-tour",
+      pageLabel: "View the St Andrews Day Tour",
+      bokunExperienceId: 1235296,
+    },
+  },
+  {
     slug: "rosslyn-chapel-da-vinci-code-guide",
     title: "Rosslyn Chapel and The Da Vinci Code: A Visitor's Guide",
     date: "2026-12-16",
