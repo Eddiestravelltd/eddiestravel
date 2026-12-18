@@ -65,7 +65,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Cathedral, Castle and Scotland's Oldest University",
         paragraphs: [
           "Long before golf made it famous, St Andrews was a place of pilgrimage. Its cathedral, consecrated in 1318 in the presence of Robert the Bruce, was the largest church in Scotland, and its ruins still dominate the east end of town — two great gable ends and a long, grassy nave open to the sky. Beside it stands the much older St Rule's Tower, built in the 1100s; visitors can climb its spiral stair for views over the town, the harbour and the coast.",
-          "A short walk along the shore brings you to St Andrews Castle, the fortified palace of the town's bishops and archbishops. It saw sieges, plots and the murder of a cardinal, and its most unusual survivals are the siege mine and countermine tunnels dug beneath it in the 1540s. On our tour the castle is seen from outside; if you would like to go in, entry is optional and paid by guests — approximately £10 per adult booked online, or £11 in person.",
+          "A short walk along the shore brings you to St Andrews Castle, the fortified palace of the town's bishops and archbishops. It saw sieges, plots and the murder of a cardinal, and its most unusual survivals are the siege mine and countermine tunnels dug beneath it in the 1540s. On our tour we take the castle in from the outside, and that is honestly the best way to see it. It is a small castle, and inside it is largely ruins, so its story reads best from the shore path — the walls, the courtyard and the dramatic clifftop setting are all in front of you. There is no need to spend money going in when everything there is to see can be seen clearly from outside.",
           "The third strand of the town is its university, founded in 1413 — the oldest in Scotland and third oldest in the English-speaking world. Its quads and chapels thread through the town centre, and its students, some in the traditional red gowns, are part of the street life. Your free time in town is for exactly this: wandering the three historic streets — North, South and Market — finding lunch, and perhaps walking out to the West Sands, the two-mile beach made famous by the opening sequence of Chariots of Fire.",
         ],
       },
@@ -94,7 +94,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is distillery admission included in the tour?",
         answer:
-          "No. The tour includes one distillery visit — Kingsbarns, Lindores Abbey or Eden Mill, subject to availability and your preference — but admission and tasting are paid by guests directly, at approximately £23–£27 per person at Kingsbarns, £25 at Lindores Abbey and £26 at Eden Mill (prices subject to change). St Andrews Castle entry, if you choose to go in, is likewise paid by guests: approximately £10 per adult online or £11 in person.",
+          "No. The tour includes one distillery visit — Kingsbarns, Lindores Abbey or Eden Mill, subject to availability and your preference — but admission and tasting are paid by guests directly, at approximately £23–£27 per person at Kingsbarns, £25 at Lindores Abbey and £26 at Eden Mill (prices subject to change). St Andrews Castle is viewed from the outside only on this tour — it is small and largely ruined, and everything can be seen clearly from the shore path, so there is no entry fee to worry about.",
       },
       {
         question: "How long is the tour, and how many guests can come?",

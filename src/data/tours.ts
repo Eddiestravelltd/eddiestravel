@@ -58,11 +58,11 @@ export const tours: Tour[] = [
     vehicle: "6-seater Mercedes V-Class",
     image: "/images/st-andrews-pilgrimage.webp",
     shortDescription:
-      "Edinburgh hotel pickup at 08:30 for St Andrews, the home of golf. Walk the Old Course and Swilcan Bridge, see the Cathedral ruins and St Andrews Castle from outside (entry optional, paid by guests: approx. £10 online / £11 in person per adult), enjoy free time in town, then a whisky distillery visit at one of Kingsbarns Distillery, Lindores Abbey Distillery or Eden Mill Distillery, subject to availability and guest preference. Admission and tasting are not included and are paid by guests directly (approx. per person: Kingsbarns £23–£27, Lindores Abbey £25, Eden Mill £26; prices subject to change). Duration is up to 10 hours depending on the distillery booking time. Private tour for up to 6 guests.",
+      "Edinburgh hotel pickup at 08:30 for St Andrews, the home of golf. Walk the Old Course and Swilcan Bridge, see the Cathedral ruins and St Andrews Castle from outside, enjoy free time in town, then a whisky distillery visit at one of Kingsbarns Distillery, Lindores Abbey Distillery or Eden Mill Distillery, subject to availability and guest preference. Admission and tasting are not included and are paid by guests directly (approx. per person: Kingsbarns £23–£27, Lindores Abbey £25, Eden Mill £26; prices subject to change). Duration is up to 10 hours depending on the distillery booking time. Private tour for up to 6 guests.",
     highlights: [
       "Old Course & Swilcan Bridge",
       "St Andrews Cathedral ruins",
-      "St Andrews Castle exterior (entry optional, self-pay)",
+      "St Andrews Castle exterior",
       "Free time in St Andrews town",
       "One distillery: Kingsbarns, Lindores Abbey or Eden Mill (entry/tasting not included)",
     ],
