@@ -34,7 +34,7 @@ export const tours: Tour[] = [
     duration: "1 Day (10 hours)",
     price: "£695",
     usdApprox: "904",
-    directSaving: "Book direct and save £255 — booking platforms charge £950 for this same tour.",
+    directSaving: "Book direct and save £95 — booking platforms charge £790 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourStirling,
     shortDescription:
@@ -54,7 +54,7 @@ export const tours: Tour[] = [
     duration: "1 Day (up to 10 hours)",
     price: "£695",
     usdApprox: "904",
-    directSaving: "Book direct and save £255 — booking platforms charge £950 for this same tour.",
+    directSaving: "Book direct and save £95 — booking platforms charge £790 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: "/images/st-andrews-pilgrimage.webp",
     shortDescription:
@@ -93,7 +93,7 @@ export const tours: Tour[] = [
     duration: "1 Day (9 hours 30 min)",
     price: "£695",
     usdApprox: "904",
-    directSaving: "Book direct and save £255 — booking platforms charge £950 for this same tour.",
+    directSaving: "Book direct and save £235 — booking platforms charge £930 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlencoeSisters,
     shortDescription:
@@ -113,7 +113,7 @@ export const tours: Tour[] = [
     duration: "1 Day (12 hours)",
     price: "£890",
     usdApprox: "1,157",
-    directSaving: "Book direct and save £330 — booking platforms charge £1,220 for this same tour.",
+    directSaving: "Book direct and save £270 — booking platforms charge £1,160 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlenfinnan,
     shortDescription:
@@ -152,7 +152,7 @@ export const tours: Tour[] = [
     duration: "1 Day (12 hours 15 min)",
     price: "£890",
     usdApprox: "1,157",
-    directSaving: "Book direct and save £330 — booking platforms charge £1,220 for this same tour.",
+    directSaving: "Book direct and save £270 — booking platforms charge £1,160 for this same tour.",
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlencoeJpg,
     shortDescription:
