@@ -143,7 +143,7 @@ const CuratedTours = () => {
                     <span className="font-heading text-lg font-bold text-primary">{tour.price} <span className="text-sm font-normal text-muted-foreground">per group · approx. US${tour.usdApprox}</span></span>
                   </div>
                   <p className="text-sm font-medium text-primary mb-2">{tour.directSaving}</p>
-                  <p className="text-xs text-muted-foreground mb-2">Guests' accommodation is not included in the tour price.</p>
+                  <p className="text-xs text-muted-foreground mb-2">Guests' accommodation is not included in the tour price. Multi-day prices include the driver-guide's overnight accommodation — no separate charge.</p>
                   {tour.requiresFerry && (
                     <div className="flex items-start gap-2 bg-accent/10 border border-accent/30 rounded-md p-3 mb-4">
                       <AlertTriangle size={16} className="text-accent mt-0.5 shrink-0" />

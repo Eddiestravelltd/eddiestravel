@@ -30,7 +30,7 @@ const Terms = () => (
         </div>
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Your tour day</h2>
-          <p>Door-to-door pick-up from your Edinburgh hotel is included on day tours unless stated otherwise. Routes may be adjusted on the day for weather, road conditions or closures; your driver-guide will discuss any change with you. Attraction entry tickets, meals and accommodation are included only where the tour description says so.</p>
+          <p>Door-to-door pick-up from your Edinburgh hotel is included on day tours unless stated otherwise. Routes may be adjusted on the day for weather, road conditions or closures; your driver-guide will discuss any change with you. Attraction entry tickets, meals and accommodation are included only where the tour description says so. Multi-day tour prices include the driver-guide's overnight accommodation, and no separate charge is made for it.</p>
         </div>
         <div>
           <h2 className="font-heading text-xl font-semibold text-foreground mb-2">Liability</h2>
