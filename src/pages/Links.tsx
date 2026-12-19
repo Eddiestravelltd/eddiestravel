@@ -1,6 +1,13 @@
 import { Link } from "react-router-dom";
 import SEO from "@/components/SEO";
-import { CalendarCheck, Ship, Flag, MessageCircle, Phone, Mail, Facebook, Instagram } from "lucide-react";
+import { CalendarCheck, Ship, Flag, MessageCircle, Phone, Mail, Facebook, Instagram, Star } from "lucide-react";
+
+const featured = {
+  label: "Leave Us a Review",
+  sub: "Toured with us? Tell others how it went — it takes a minute",
+  href: "https://www.facebook.com/EddiesTravelScotland/reviews",
+  icon: Star,
+};
 
 const external = [
   {
@@ -84,6 +91,21 @@ const Links = () => {
         </div>
 
         <div className="space-y-3">
+          <a
+            href={featured.href}
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-3 w-full px-5 py-4 rounded-full bg-accent text-accent-foreground font-semibold text-sm shadow hover:bg-gold-hover transition-colors"
+          >
+            <featured.icon size={20} className="shrink-0" />
+            <span className="text-left">
+              <span className="block">{featured.label}</span>
+              <span className="block text-xs font-normal text-accent-foreground/80">
+                {featured.sub}
+              </span>
+            </span>
+          </a>
+
           {internal.map((item) => (
             <Link
               key={item.to}
