@@ -251,7 +251,7 @@ const Index = () => {
               className="rounded-lg w-full object-cover aspect-[3/4]"
               loading="lazy"
             />
-            div>
+          </div>
           <div>
             <h2 className="font-heading text-3xl sm:text-4xl font-bold mb-4">
               Meet Eddie — <span className="text-primary">Your Personal Driver-Guide</span>
