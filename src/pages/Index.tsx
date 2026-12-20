@@ -264,9 +264,6 @@ const Index = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               Guiding for 9 years, Eddie combines deep local knowledge, professional driving and a genuine passion for Scottish history, culture and whisky.
             </p>
-            <p className="text-muted-foreground leading-relaxed mb-4">
-              He has hosted international travellers, whisky enthusiasts, VIP guests and business delegations — and still drives every tour himself, in his own Mercedes V-Class, for a maximum of 6 guests.
-            </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
               From the Highlands to the distilleries of Speyside and Islay, every journey is designed around your interests, your pace and your preferences.
             </p>
