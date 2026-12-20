@@ -251,12 +251,7 @@ const Index = () => {
               className="rounded-lg w-full object-cover aspect-[3/4]"
               loading="lazy"
             />
-            <div className="flex items-center">
-              <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">
-                "You don't book a company. You book me — I plan your day personally, and drive most tours myself. When I can't, one of my hand-picked driver-guides will look after you just as well."
-              </p>
-            </div>
-          </div>
+            div>
           <div>
             <h2 className="font-heading text-3xl sm:text-4xl font-bold mb-4">
               Meet Eddie — <span className="text-primary">Your Personal Driver-Guide</span>
