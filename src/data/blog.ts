@@ -81,7 +81,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Visiting St Andrews from Edinburgh",
         paragraphs: [
           "St Andrews has no railway station of its own — trains from Edinburgh run to Leuchars, about ten minutes away, where you change to a bus or taxi for the last stretch. It works, but between connections and the walk from the bus station, the journey eats into the day at both ends, and the distilleries sit out in the Fife countryside, beyond easy reach of the bus routes.",
-          "A private tour keeps it simple. We collect you from your Edinburgh hotel at 08:30 and cover the whole day — the Old Course, the cathedral and castle, free time in town and one distillery — in a Mercedes V-Class for up to six guests, for up to ten hours depending on the distillery booking time. Eddie plans every tour personally and drives most of them himself, and when he cannot be there , a hand-picked driver-guide takes the wheel. The St Andrews day tour is £695 per group when you book direct; the same tour is £950 on the booking platforms.",
+          "A private tour keeps it simple. We collect you from your Edinburgh hotel at 08:30 and cover the whole day — the Old Course, the cathedral and castle, free time in town and one distillery — in a Mercedes V-Class for up to six guests, for up to ten hours depending on the distillery booking time. Eddie plans every tour personally and drives most of them himself, and when he cannot be there, a hand-picked driver-guide takes the wheel. The St Andrews day tour is £695 per group when you book direct; the same tour is £950 on the booking platforms.",
         ],
       },
     ],
@@ -158,7 +158,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Visiting Rosslyn Chapel from Edinburgh",
         paragraphs: [
           "The chapel is close to Edinburgh on the map, but reaching it without a car takes some doing. Roslin has no railway station, buses from the city are not frequent, and a missed connection sits badly with a timed entry slot you have already paid for. Add the onward journey to Dunfermline and Stirling, and a day that looks simple becomes a chain of timetables.",
-          "A private tour removes the chain. We collect you from your Edinburgh hotel, time the day around your chapel slot, and cover Dunfermline and Stirling in between, in a Mercedes V-Class for up to six guests. Eddie plans every tour personally and drives most of them himself, and when he cannot be there , a hand-picked driver-guide takes the wheel. The Rosslyn day tour is £695 per group, for up to ten hours.",
+          "A private tour removes the chain. We collect you from your Edinburgh hotel, time the day around your chapel slot, and cover Dunfermline and Stirling in between, in a Mercedes V-Class for up to six guests. Eddie plans every tour personally and drives most of them himself, and when he cannot be there, a hand-picked driver-guide takes the wheel. The Rosslyn day tour is £695 per group, for up to ten hours.",
         ],
       },
     ],
