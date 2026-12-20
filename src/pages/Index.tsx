@@ -87,7 +87,7 @@ const Index = () => {
       {/* Book Direct Banner */}
       <div className="bg-primary text-primary-foreground text-center px-4 py-3">
         <p className="text-sm sm:text-base font-medium">
-          Book Direct &amp; Save — no booking platform fees. Best price guaranteed when you book on this website.
+          Book Direct &amp; Save — no booking platform fees. Best price when you book on this website.
         </p>
       </div>
 
@@ -95,10 +95,10 @@ const Index = () => {
       <section className="border-b border-border bg-background">
         <div className="container-narrow mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6 px-4 py-8 text-center">
           {[
-            { title: "Based in Scotland Since 2000", desc: "Deep local knowledge, not a script" },
+            { title: "Edinburgh-Based Driver-Guide", desc: "Deep local knowledge, not a script" },
             { title: "Luxury Mercedes V-Class", desc: "Up to 6 guests, Edinburgh hotel pick-up" },
             { title: "Private Tours Only", desc: "Never shared with strangers" },
-            { title: "English & Mandarin Driver-Guide", desc: "You talk to Eddie directly" },
+            { title: "EWA Whisky Diploma", desc: "You talk to Eddie directly" },
           ].map((item) => (
             <div key={item.title}>
               <p className="font-heading font-semibold">{item.title}</p>
@@ -149,7 +149,7 @@ const Index = () => {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { icon: MapPin, title: "Local Expertise", desc: "Living in Scotland since 2000, we share stories and secrets you won't find in any guidebook." },
+              { icon: MapPin, title: "Local Expertise", desc: "We share stories and secrets you won't find in any guidebook." },
               { icon: Shield, title: "Small Groups", desc: "Maximum 6 guests per tour means personal attention, flexible stops and a relaxed pace." },
               { icon: Heart, title: "Bespoke Itineraries", desc: "From a single day to a fortnight, every itinerary is crafted around your interests and pace.", link: "/bespoke-tours" },
               { icon: Star, title: "Premium Comfort", desc: "Travel in a luxury Mercedes minivan with complimentary water and door-to-door pick-up." },
@@ -262,7 +262,7 @@ const Index = () => {
               Meet Eddie — <span className="text-primary">Your Personal Driver-Guide</span>
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Based in Scotland since 2000 and guiding for 9 years, Eddie combines deep local knowledge, professional driving and a genuine passion for Scottish history, culture and whisky.
+              Guiding for 9 years, Eddie combines deep local knowledge, professional driving and a genuine passion for Scottish history, culture and whisky.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               He has hosted international travellers, whisky enthusiasts, VIP guests and business delegations — and still drives every tour himself, in his own Mercedes V-Class, for a maximum of 6 guests.
@@ -353,7 +353,7 @@ const Index = () => {
             </h2>
           </div>
           <ul className="max-w-3xl mx-auto space-y-4 text-muted-foreground leading-relaxed">
-            <li><strong className="text-foreground">Best price guaranteed</strong> — booking platforms add up to 27% commission. Book here and that money stays in your pocket.</li>
+            <li><strong className="text-foreground">Best price when you book direct</strong> — booking platforms add up to 27% commission. Book here and that money stays in your pocket.</li>
             <li><strong className="text-foreground">Free cancellation</strong> up to 7 days before your tour.</li>
             <li><strong className="text-foreground">Talk to us directly</strong> — message Eddie on WhatsApp, no call centres, no middlemen.</li>
             <li><strong className="text-foreground">Your tour, your pace</strong> — the route can be tailored to you. Want a shorter day, more photo stops, or to skip the long drive to Loch Ness? Just ask Eddie. Door-to-door pickup from your Edinburgh hotel included.</li>

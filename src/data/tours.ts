@@ -117,11 +117,11 @@ export const tours: Tour[] = [
     vehicle: "6-seater Mercedes V-Class",
     image: tourGlenfinnan,
     shortDescription:
-      "Edinburgh hotel pickup at 08:00 via Glencoe and Fort William to the Glenfinnan Viaduct and Loch Shiel, returning by the Laggan Road with Pitlochry as the last comfort stop. The Jacobite steam train runs April-October only and seeing it cross is not guaranteed; Highland cows are subject to season and weather and are not guaranteed in winter.",
+      "Edinburgh hotel pickup at 08:00 via Glencoe and Fort William to the Glenfinnan Viaduct and Loch Shiel, returning by the Laggan Road with Pitlochry as the last comfort stop. The Jacobite steam train runs April-October only and seeing it cross cannot be promised; Highland cows are subject to season and weather and are not always seen in winter.",
     highlights: [
       "Glencoe & Fort William",
       "Glenfinnan Viaduct & Loch Shiel",
-      "Highland cows (seasonal, not guaranteed in winter)",
+      "Highland cows (seasonal, not always seen in winter)",
       "Laggan Road return via Spean Bridge",
       "Pitlochry comfort stop",
     ],
