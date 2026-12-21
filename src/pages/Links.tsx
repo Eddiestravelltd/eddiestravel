@@ -5,7 +5,7 @@ import { CalendarCheck, Ship, Flag, MessageCircle, Phone, Mail, Facebook, Instag
 const featured = {
   label: "Leave Us a Review",
   sub: "Toured with us? Tell others how it went — it takes a minute",
-  href: "https://www.facebook.com/EddiesTravelScotland/reviews",
+href: "https://search.google.com/local/writereview?placeid=ChIJw3_g2q9LYA4RVgLRtG1Mn2M",
   icon: Star,
 };
 
